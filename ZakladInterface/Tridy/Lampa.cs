@@ -18,4 +18,4 @@ namespace ZakladInterface.Tridy
             JeZapnuto = false;
         }
     }
-}
+} 
